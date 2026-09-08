@@ -108,7 +108,7 @@ def is_library(name: str) -> bool:
 
 
 def renaming_rules(old_name: str) -> str:
-    return re.sub(r"^(lib.*)", r"\1-deb", old_name)
+    return re.sub(r"^(lib.*[0-9\.\-](-dev))?$", r"\1-deb", old_name)
 
 
 # This probably has a lot of bugs.
