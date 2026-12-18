@@ -42,7 +42,7 @@ static int cb_ini_vpkg_config(const char *s_, size_t sl_, const char *k_, size_t
         }
     }
 
-    if (inserted && version.size()) {
+    if (version.size()) {
         iterator->second.version = version;
     }
 
